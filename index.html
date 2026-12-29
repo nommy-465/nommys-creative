@@ -512,6 +512,11 @@ details.email-contact{padding:0;align-self:start}
 .nav a.instagram-nav:hover{color:var(--navy)}
 .mobile-nav a.instagram-mobile{display:flex;align-items:center;gap:9px;min-height:44px;color:var(--teal)}
 
+/* ヒーロー直下のブランドアニメーション */
+.intro{padding-top:clamp(12px,2vw,22px)}
+.intro-brand-animation{display:block;width:84px;margin:0 auto 9px}
+.intro-brand-animation img{width:100%;height:auto;aspect-ratio:1/1;display:block}
+@media(max-width:820px){.intro-brand-animation{width:70px;margin-bottom:8px}}
 </style>
 </head>
 <body>
@@ -541,6 +546,10 @@ details.email-contact{padding:0;align-self:start}
 </section>
 
 <section class="intro"><div class="container">
+<picture class="intro-brand-animation">
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/brand-icon.png">
+<img src="assets/hero-brand-animation.gif" alt="NOMMYのロゴ" width="240" height="240" decoding="async">
+</picture>
 <div class="intro-lead">
 <h1>撮影から、伝わる広告まで。<br>現場を知るクリエイティブ。</h1>
 <p class="intro-promise">海辺のお店・施設・イベントの「伝える」を、まとめて引き受けます。</p>
